@@ -1,4 +1,8 @@
 # ◈ ECHO-AXIOM
+## Run in Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dobariyajay17/ECHO-AXIOM/blob/main/ECHO_AXIOM_Development.ipynb)
+
 
 ### An AI-powered conversational assistant
 
